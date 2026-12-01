@@ -46,7 +46,7 @@ jobs:
                 GCC_PREFIX=$(find $PWD/tc/gcc/bin -name '*-gcc' | head -n1 | sed 's/.*\///;s/gcc$//')
                 echo "Detected GCC prefix: $GCC_PREFIX"
                 
-                curl -LSs "https://raw.githubusercontent.com/backslashxx/KernelSU/master/kernel/setup.sh" | bash -s ${{ github.event.inputs.kernelsu_branch }}
+                curl -LSs "https://raw.githubusercontent.com/re-noroi/KernelSU/refs/heads/xxksu-driver/kernel/setup.sh" | bash -s ${{ github.event.inputs.kernelsu_branch }}
                 
                 sed -i 's/"K11A_GY_4520mah"/"j3ssun_5000mah"/g' drivers/power/supply/qcom/qpnp-fg-gen4.c
                 sed -i 's/"K11A_FMT_4520mah"/"j3ssun_5000mah"/g' drivers/power/supply/qcom/qpnp-fg-gen4.c
